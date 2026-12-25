@@ -670,6 +670,10 @@ body.nav-active {
   }
 }
 
+.hero .section-subtitle {
+  text-shadow: 0 2px 12px var(--black);
+}
+
 .hero .section-subtitle::after {
   margin-block: 14px 20px;
 }
