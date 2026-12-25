@@ -59,6 +59,59 @@
     />
     <link rel="preload" as="image" href="./assets/images/photos/hummus.jpg" />
     <link rel="preload" as="image" href="./assets/images/photos/tray.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "@id": "https://kabobroyale.com/#restaurant",
+        "name": "Kabob Royale",
+        "url": "https://kabobroyale.com/",
+        "image": "https://kabobroyale.com/assets/images/photos/tray.jpg",
+        "logo": "https://kabobroyale.com/assets/images/branding/kabob-royale-logo.png",
+        "telephone": "+1-248-548-1111",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "27912 John R Rd",
+          "addressLocality": "Madison Heights",
+          "addressRegion": "MI",
+          "addressCountry": "US"
+        },
+        "servesCuisine": ["Mediterranean", "Middle Eastern"],
+        "menu": "https://kabobroyale.com/menu.html",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "11:00",
+            "closes": "21:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "12:00",
+            "closes": "21:00"
+          }
+        ],
+        "areaServed": [
+          { "@type": "City", "name": "Madison Heights, MI" },
+          { "@type": "City", "name": "Royal Oak, MI" },
+          { "@type": "City", "name": "Troy, MI" },
+          { "@type": "City", "name": "Warren, MI" },
+          { "@type": "City", "name": "Hazel Park, MI" },
+          { "@type": "City", "name": "Clawson, MI" }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/profile.php?id=100028409486362",
+          "https://www.instagram.com/kabobroyale/"
+        ]
+      }
+    </script>
   </head>
 
   <body id="top">
@@ -510,6 +563,35 @@
                 data-parallax-speed="1"
               />
             </figure>
+          </div>
+        </section>
+        <section
+          class="section local-area bg-black-10 text-center"
+          aria-labelledby="local-area-title"
+        >
+          <div class="container">
+            <p class="label-2 section-subtitle">Visit Us</p>
+
+            <h2 class="headline-1 section-title" id="local-area-title">
+              Serving Madison Heights &amp; Nearby
+            </h2>
+
+            <p class="section-text">
+              Stop in for shawarma, kabobs, and falafel, or call ahead for
+              catering. We're a short drive from Royal Oak, Troy, Warren, Hazel
+              Park, and Clawson.
+            </p>
+
+            <a
+              href="https://maps.app.goo.gl/3vivibsSsB4riK5o7"
+              class="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Get directions to Kabob Royale (opens in a new tab)"
+            >
+              <span class="text text-1">Get Directions</span>
+              <span class="text text-2" aria-hidden="true">Get Directions</span>
+            </a>
           </div>
         </section>
         <section

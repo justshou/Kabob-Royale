@@ -814,6 +814,15 @@ body.nav-active {
   padding-inline-start: 50px;
 }
 
+.local-area .section-text {
+  max-width: 640px;
+  margin: 15px auto 30px;
+}
+
+.local-area .btn {
+  margin-inline: auto;
+}
+
 .testi {
   padding-block-end: 340px;
   position: static;
