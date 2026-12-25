@@ -674,6 +674,10 @@ body.nav-active {
   margin-block: 14px 20px;
 }
 
+.hero-title {
+  text-wrap: balance;
+}
+
 .hero-text {
   margin-block: 10px 40px;
 }
